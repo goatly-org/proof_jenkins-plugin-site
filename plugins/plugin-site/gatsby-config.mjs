@@ -45,7 +45,13 @@ const config = {
         description: 'Jenkins – an open source automation server which enables developers around the world to reliably build, test, and deploy their software',
         image: 'https://jenkins.io/images/logo-title-opengraph.png',
         twitterUsername: '@JenkinsCI'
-    }
+    },
+    // goatly: Gatsby exports CSS module class names in camelCase
+    vite: {
+        css: {modules: {localsConvention: 'dashesOnly'}},
+        // goatly: react-timeago's ESM build has extensionless imports that Node can't load
+        ssr: {noExternal: ['react-timeago']},
+    },
 };
 
 config.plugins = [
