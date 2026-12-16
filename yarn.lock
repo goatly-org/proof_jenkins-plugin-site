@@ -4560,7 +4560,7 @@ __metadata:
     eslint-plugin-react: "npm:7.37.5"
     find-package-json: "npm:1.2.0"
     fsevents: "npm:^2.3.3"
-    gatsby: "npm:goatly@0.4.0"
+    gatsby: "npm:goatly@0.5.0"
     gatsby-cli: "npm:5.16.0"
     gatsby-plugin-algolia: "npm:1.0.3"
     gatsby-plugin-canonical-urls: "npm:5.16.0"
@@ -9820,9 +9820,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"gatsby@npm:goatly@0.4.0":
-  version: 0.4.0
-  resolution: "goatly@npm:0.4.0"
+"gatsby@npm:goatly@0.5.0":
+  version: 0.5.0
+  resolution: "goatly@npm:0.5.0"
   dependencies:
     "@sindresorhus/slugify": "npm:^4.0.1"
     "@vitejs/plugin-react": "npm:^6.3.1"
@@ -9851,7 +9851,7 @@ __metadata:
   bin:
     gatsby: bin/goatly.js
     goatly: bin/goatly.js
-  checksum: 10c0/34c5249561d76ac2d716003f5678bf278ddbad7e74c30f9da45e50dbdfc0b2337bc24818062099abff70f58653157ce0629e1f863e08d1ab875e325f3efdc43c
+  checksum: 10c0/b7aede9353db26c8acc3283ba7df6524a0a58ffab871e2960d358ed83391bb30747a5a2d8d6fa7dd9759a83abc835bd7aef96af333f200f3ee5075f72190ce31
   languageName: node
   linkType: hard
 
