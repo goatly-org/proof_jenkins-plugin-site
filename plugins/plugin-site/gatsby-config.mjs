@@ -46,12 +46,8 @@ const config = {
         image: 'https://jenkins.io/images/logo-title-opengraph.png',
         twitterUsername: '@JenkinsCI'
     },
-    // goatly: Gatsby exports CSS module class names in camelCase
-    vite: {
-        css: {modules: {localsConvention: 'dashesOnly'}},
-        // goatly: react-timeago's ESM build has extensionless imports that Node can't load
-        ssr: {noExternal: ['react-timeago']},
-    },
+    // goatly: react-timeago's ESM build has extensionless imports that Node can't load
+    vite: {ssr: {noExternal: ['react-timeago']}},
 };
 
 config.plugins = [
